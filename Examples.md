@@ -173,4 +173,11 @@ function sv_example( url )
     url = "https://github.com/eishius/eUtils-lib"
     return eUtils:formHttp( url )
 end 
+
+// Example: familyShare( p, sid, punish )
+function sv_example( id )
+    if id == "" or id == nil then return end
+    id = self:SteamID()
+    return eUtils:familyShare(id, "kick")
+end 
 ```
