@@ -152,7 +152,7 @@ end
 ```
 ## sv_init.lua Examples
 
-``lua
+```lua
 // Example: receiveData( d )
 function sv_example( d )
     if d == "" or d == nil then return end 
