@@ -180,4 +180,24 @@ function sv_example( id )
     id = self:SteamID()
     return eUtils:familyShare(id, "kick")
 end 
+
+// Example: getAllSteamID
+function sv_example()
+    local example = eUtils:getAllSteamID(false)
+    return exmaple 
+end
+ 
+// Example: getAllSteamID64
+function sv_example()
+    local example = eUtils:getAllSteamID64()
+    return exmaple 
+end 
+
+// Example: getAllIPAddress
+function sv_example()
+    local example = eUtils:getAllIPAddress()
+    return exmaple 
+end 
+
+end
 ```
