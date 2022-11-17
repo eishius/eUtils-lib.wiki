@@ -3,5 +3,7 @@
 ## Quick Links
 * [Home Page](https://github.com/eishius/eUtils-lib/wiki)
 * [Player Utils]()
-* [Other Utils()
+* [Other Utils]()
+* [Setup]()
+* [Globals]()
 
